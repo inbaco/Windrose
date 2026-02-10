@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Windrose Global E700 | Redesigning Long-Haul</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-gold: #c5a059;
+            --bg-black: #0a0a0a;
+            --text-gray: #a0a0a0;
+            --pure-white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-black);
+            color: var(--pure-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://windrose.tech/static/media/truck-hero.jpg'); /* Placeholder for actual asset */
+            background-size: cover;
+            background-position: center;
+            animation: fadeIn 1.5s ease-in;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            letter-spacing: -2px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .hero p {
+            color: var(--primary-gold);
+            font-size: 1.2rem;
+            letter-spacing: 4px;
+            font-weight: 300;
+        }
+
+        /* Stats Grid */
+        .stats-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            padding: 5rem 10%;
+            background: #111;
+        }
+
+        .stat-card {
+            text-align: center;
+            padding: 2rem;
+            border-bottom: 2px solid #222;
+            transition: transform 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-gold);
+        }
+
+        .stat-card h2 {
+            font-size: 3rem;
+            color: var(--primary-gold);
+        }
+
+        .stat-card p {
+            color: var(--text-gray);
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            margin-top: 10px;
+        }
+
+        /* Content Sections */
+        .content-section {
+            padding: 8rem 10%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .content-section:nth-child(even) {
+            background: #0d0d0d;
+        }
+
+        .text-box h3 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--pure-white);
+        }
+
+        .text-box p {
+            color: var(--text-gray);
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .content-section {
+                grid-template-columns: 1fr;
+                padding: 4rem 5%;
+            }
+            .hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>Global E700</h1>
+        [span_0](start_span)<p>Redesigning the way trucks are built, operated, and designed[span_0](end_span)</p>
+    </section>
+
+    <section class="stats-container">
+        <div class="stat-card reveal">
+            <h2>670km</h2>
+            [span_1](start_span)<p>Conservative Range[span_1](end_span)</p>
+        </div>
+        <div class="stat-card reveal">
+            <h2>700+</h2>
+            [span_2](start_span)<p>Kilowatt Hour Battery[span_2](end_span)</p>
+        </div>
+        <div class="stat-card reveal">
+            <h2>800V</h2>
+            [span_3](start_span)<p>High Voltage Platform[span_3](end_span)</p>
+        </div>
+        <div class="stat-card reveal">
+            <h2>$250k</h2>
+            [span_4](start_span)<p>Target Price Point[span_4](end_span)</p>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <div class="text-box reveal">
+            <h3>The Bullet Train Design</h3>
+            [span_5](start_span)<p>Traditional trucks haven't changed much since 1890[span_5](end_span). [span_6](start_span)The Global E700 uses a "bullet train" aerodynamic profile to maximize efficiency[span_6](end_span).</p>
+            [span_7](start_span)[span_8](start_span)<p>Unlike US style "long-nose" or European "cabovers," we've redesigned the entire arrangement to fit into this highly optimized shape[span_7](end_span)[span_8](end_span).</p>
+        </div>
+        <div class="text-box reveal">
+            <h3>Central Driving Position</h3>
+            [span_9](start_span)<p>The first truck with a central driving position to be globally homologated[span_9](end_span). [span_10](start_span)By sitting the driver in the middle, we eliminate the need for separate left-hand and right-hand drive versions[span_10](end_span).</p>
+            [span_11](start_span)<p>This allows for a single global design that simplifies manufacturing and scaling[span_11](end_span).</p>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <div class="text-box reveal">
+            <h3>Built for the Driver</h3>
+            [span_12](start_span)<p>We want to make trucks driver-friendly, not driver-removing[span_12](end_span). [span_13](start_span)[span_14](start_span)The E700 features a massive sleeper cab with a "flamboyant" amount of space[span_13](end_span)[span_14](end_span).</p>
+            [span_15](start_span)<p>Features include refrigerators, privacy curtains, and versions with microwaves and faucets[span_15](end_span).</p>
+        </div>
+        <div class="text-box reveal">
+            <h3>LFP Battery Technology</h3>
+            [span_16](start_span)<p>We chose LFP (Lithium Iron Phosphate) for two reasons: safety and longevity[span_16](end_span).</p>
+            <ul>
+                [span_17](start_span)<li style="color: var(--text-gray); margin-bottom: 10px;"><b>Safety:</b> 25 seconds of escape time during a thermal event[span_17](end_span).</li>
+                [span_18](start_span)<li style="color: var(--text-gray);"><b>Longevity:</b> Twice the cycle life of NMC, allowing batteries to be dual-purposed for energy storage[span_18](end_span).</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="content-section" style="text-align: center; display: block;">
+        <div class="text-box reveal" style="max-width: 800px; margin: 0 auto;">
+            <h3>The "Glocal" Model</h3>
+            [span_19](start_span)<p>Our decentralized manufacturing approach—"Glocal"—combines global design with local assembly[span_19](end_span). [span_20](start_span)We utilize 13-step sub-assembly kits to train local partners, protecting local jobs while scaling rapidly[span_20](end_span).</p>
+        </div>
+    </section>
+
+    <script>
+        // Simple scroll reveal animation
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 150;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        // Trigger once on load
+        reveal();
+    </script>
+</body>
+</html>
